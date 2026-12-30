@@ -102,6 +102,6 @@ Para cualquier consulta relacionada con esta política de privacidad, puedes con
 
 Siesta Labs
 
-Correo electrónico: pepespain@gmail.com
+Correo electrónico: siestalabsdevteam@gmail.com
 
 © 2026 Siesta Labs. Todos los derechos reservados.
